@@ -95,7 +95,8 @@ La división en binario es similar a la decimal, la única diferencia es que a l
      00001
 # Ejercicios: 
 
-
+![](https://raw.githubusercontent.com/andresGPY22/FundComputaciones-OF20/master/Rep%201.png)
+![](https://raw.githubusercontent.com/andresGPY22/FundComputaciones-OF20/master/Rep%202.png)
 
 
 
