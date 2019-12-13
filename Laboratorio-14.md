@@ -29,7 +29,7 @@ Para(i <- 1 ; i <= 20 ; i++)
 Para(i <- 1 ; i <= 20 ; i = i + 2)
 
 ### c) Al usar un contador j que tiene un valor inicial de 1, un valor ﬁnal de 100 y un incremento de 5.
-Para(i <- 1 ; i <= 20 ; i = i + 5)
+Para(i <- 1 ; i <= 100 ; i = i + 5)
 
 ### d) Al usar un contador i cuenta que tiene valor inicial de 20, un valor ﬁnal de 1 y un incremento de -1.
 Para(i <- 20 ; i <= 20 ; i = i -1)
