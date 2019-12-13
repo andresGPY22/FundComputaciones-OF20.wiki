@@ -19,7 +19,7 @@ Fin_Para
 
 Fin
 
-
+![](https://raw.githubusercontent.com/andresGPY22/FundComputaciones-OF20/master/Laboratorio%2014/1.jpg)
 
 ## 23. Escriba instrucciones Para individuales para los siguientes casos:
 ### a) Al usar un contador i que tiene valor inicial de 1, un valor ﬁnal de 20 y un incremento de 1.
@@ -62,6 +62,7 @@ total ← total +1
 Fin_Para
 
 Fin
+![](https://raw.githubusercontent.com/andresGPY22/FundComputaciones-OF20/master/Laboratorio%2014/2.jpg)
 
 
 ## b)
@@ -81,6 +82,7 @@ Para(cuenta <-1; <=10, i++) hacer
 Fin_Para
 
 Fin
+![](https://raw.githubusercontent.com/andresGPY22/FundComputaciones-OF20/master/Laboratorio%2014/3.jpg)
 
 
 
@@ -102,6 +104,7 @@ Para(i <-1; <=15; i++) hacer
 Fin_Para
 Fin
 
+![](https://raw.githubusercontent.com/andresGPY22/FundComputaciones-OF20/master/Laboratorio%2014/4.jpg)
 
 
 ## d)
@@ -121,6 +124,7 @@ Para(i=<-1; <=10; i++) hacer
 
 Fin_Para
 Fin
+![](https://raw.githubusercontent.com/andresGPY22/FundComputaciones-OF20/master/Laboratorio%2014/5.jpg)
 
 
 ## e)
@@ -141,6 +145,7 @@ Para(icnt<-1; <= 8; icnt++) hacer
 Fin_Para
 Fin
 
+![](https://raw.githubusercontent.com/andresGPY22/FundComputaciones-OF20/master/Laboratorio%2014/6.jpg)
 
 
 ## f)
@@ -161,6 +166,7 @@ Para(j=<-1;<= 8; j++) hacer
 Fin_Para
 Fin
 
+![](https://raw.githubusercontent.com/andresGPY22/FundComputaciones-OF20/master/Laboratorio%2014/7.jpg)
 
 
 ## 27. Escriba un algoritmo que calcule y visualice el más grande, el más pequeño y la media de N números. El valor de N se solicitara al principio del algoritmo y los números serán introducidos por el usuario.
